@@ -15,5 +15,6 @@ Database: UniProtKB/Swiss-Prot, protein BLAST (NCBI)
 | Semnopithecus entellus | P02032 | 97.26% |
 | Colobus polykomos | P19885 | 95.92% |
 | Mus musculus (beta-1) | P02088 | 80.27% |
-
+| Gallus gallus (chicken) | P02112 | 69.39% |
+Note: the chicken value comes from a Biopython pairwise alignment (BLOSUM62, 102 identical positions out of 147), not from the BLAST search above.
 What I learned: species that are closer to humans have more similar sequences.
